@@ -1,0 +1,10 @@
+# Datos: pesan mucho y se pueden volver a descargar
+data/*
+!data/.gitkeep
+
+# Claves secretas: NUNCA a GitHub
+.env
+
+# Archivos basura que generan Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
