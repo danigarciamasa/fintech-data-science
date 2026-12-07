@@ -4,7 +4,7 @@
 
 Portfolio educativo de 18 retos de data science con datos reales de finanzas y tecnología (bolsa, criptomonedas, préstamos, fraude, clientes de banca). Cada reto responde a una pregunta concreta (ver la lista en `README.md`) y los resultados se publican aunque la respuesta sea negativa. Es material educativo: nada debe presentarse como consejo de inversión.
 
-El proyecto está en su fase inicial (reto 2 de 18): de momento solo existe la estructura de carpetas, sin código, dependencias declaradas ni tests. Cuando se añadan (p. ej. `requirements.txt`, scripts en `src/`), actualiza este archivo con los comandos reales.
+El proyecto va por el reto 2 de 18. Ya existen `requirements.txt` y el primer script (`src/descargar_precios.py`); todavía no hay tests. Cuando se añadan scripts o comandos nuevos, actualiza la sección «Comandos».
 
 ## Idioma
 
@@ -17,6 +17,23 @@ Todo el proyecto está en español: README, nombres de ramas (`leccion-2-radar`,
 - `src/`: código Python reutilizable (descarga, limpieza, funciones) que importan los notebooks.
 - `models/`: modelos entrenados.
 - Las claves de API van en `.env` (ignorado por git), nunca en el código ni en notebooks.
+
+## Comandos
+
+Desde la carpeta del proyecto, en PowerShell:
+
+```powershell
+# Activar el entorno virtual (una vez en cada terminal nueva)
+.venv\Scripts\Activate.ps1
+
+# Instalar las dependencias (solo la primera vez o si cambia requirements.txt)
+pip install -r requirements.txt
+
+# Reto 2: descargar y limpiar los precios -> data/precios_cierre.csv
+python src/descargar_precios.py
+```
+
+Yahoo Finance a veces limita las descargas y algunos activos llegan vacíos ("possibly delisted"). El script reintenta automáticamente; si aun así falla, espera unos minutos y vuelve a ejecutarlo.
 
 ## Stack previsto
 
