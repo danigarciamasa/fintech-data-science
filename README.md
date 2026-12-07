@@ -21,6 +21,7 @@
 - `notebooks/`: análisis exploratorios y resultados, en Jupyter.
 - `src/`: código reutilizable en Python (descarga y limpieza de datos, funciones).
 - `models/`: modelos entrenados.
+- `figuras/`: gráficos con los resultados.
 
 ## Herramientas
 
@@ -28,7 +29,23 @@ Python (pandas, NumPy, scikit-learn), SQL (DuckDB), PySpark, PyTorch, Git y GitH
 
 ## Estado
 
-🚧 En progreso: reto 1 de 18.
+🚧 En progreso: reto 2 de 18.
+
+## Retos
+
+### Reto 2: radar de big tech con Claude Code
+
+**Pregunta:** ¿qué gran tecnológica ha sido la mejor y la peor del último mes?
+
+**Qué hice:** programé con Claude Code dos scripts en Python. `src/descargar_precios.py` descarga 10 años de precios (Apple, Microsoft, NVIDIA, Google, Amazon, Meta, Tesla, Bitcoin y el S&P 500) con yfinance y los limpia. `src/radar_big_tech.py` calcula la rentabilidad del último mes y dibuja el radar.
+
+**Resultado (del 04/11/2026 al 04/12/2026):** solo Tesla subió (+6,6 %). El mercado (S&P 500) cayó un 5,1 %, NVIDIA un 30,5 % y Bitcoin un 43,6 %.
+
+![Radar de big tech](figuras/radar_big_tech.png)
+
+**Trabajar con una IA:** revisé cada paso y anoté 4 errores de Claude Code en [registro-errores-claude.md](registro-errores-claude.md). El más importante: me dio una explicación convincente de un fallo (culpó al antivirus) que no había comprobado.
+
+**Cómo ejecutarlo:** ver la sección "Comandos" de [CLAUDE.md](CLAUDE.md).
 
 ## Aviso
 
