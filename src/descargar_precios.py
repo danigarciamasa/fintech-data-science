@@ -24,6 +24,7 @@ ACTIVOS = {
     "GOOGL": "google",  # acción clase A (con voto); GOOG es la clase C
     "AMZN": "amazon",
     "META": "meta",  # antes cotizaba como FB; Yahoo guarda el historial en META
+    "TSLA": "tesla",
     "BTC-USD": "bitcoin",
     "^GSPC": "sp500",  # el "^" indica que es un índice, no una acción
 }

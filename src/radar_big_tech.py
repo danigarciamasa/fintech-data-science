@@ -35,6 +35,7 @@ NOMBRES = {
     "google": "Google",
     "amazon": "Amazon",
     "meta": "Meta",
+    "tesla": "Tesla",
     "bitcoin": "Bitcoin",
     "sp500": "S&P 500",
 }
